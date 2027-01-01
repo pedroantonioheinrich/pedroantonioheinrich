@@ -26,7 +26,7 @@ Meu foco é evoluir em **back-end**, arquitetura de aplicações, APIs, seguran�
 | Projeto | Tecnologia | Tema |
 | --- | --- | --- |
 | [LinguagemP](https://github.com/pedroantonioheinrich/LinguagemP) | C | Linguagens de programação |
-| [Shell-Portugu-s-BR](https://github.com/pedroantonioheinrich/Shell-Portugu-s-BR) | C | Shell e sistemas |
+| [Shell-Portugues-BR](https://github.com/pedroantonioheinrich/Shell-Portugues-BR) | C | Shell e sistemas |
 | [C-WebUI](https://github.com/pedroantonioheinrich/C-WebUI) | C | Interfaces web |
 | [qrcode-generator](https://github.com/pedroantonioheinrich/qrcode-generator) | JavaScript | Gerador de QR codes no terminal |
 | [pylibs-indexer](https://github.com/pedroantonioheinrich/pylibs-indexer) | HTML | Ferramentas e experimentos web |
